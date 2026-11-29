@@ -1,5 +1,7 @@
 # retry-client
 
+> Demo project for [DocDrift](https://github.com/Pranavvr/docdrift). See its comments on the [pull requests](https://github.com/Pranavvr/docdrift-demo/pulls).
+
 A minimal HTTP client with automatic retries.
 
 ## Usage
