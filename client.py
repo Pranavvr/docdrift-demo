@@ -21,4 +21,4 @@ def get(url):
         except OSError:
             if attempt < MAX_RETRIES - 1:
                 time.sleep(BACKOFF_SECONDS)
-    raise ClientError(f"GET {url} failed after {MAX_RETRIES} attempts")
+    return None
