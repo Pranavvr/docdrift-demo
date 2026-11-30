@@ -4,7 +4,7 @@ import time
 import urllib.request
 
 MAX_RETRIES = 3
-BACKOFF_SECONDS = 2
+BACKOFF_SECONDS = 4
 TIMEOUT_SECONDS = 10
 
 
